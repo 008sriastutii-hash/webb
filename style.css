@@ -1,0 +1,461 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f5f0;
+    color: #222;
+}
+
+/* NAVBAR */
+
+nav {
+    width: 100%;
+    padding: 25px 60px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #222;
+    font-size: 14px;
+}
+
+
+/* HERO */
+
+.hero {
+    min-height: 70vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.small-text {
+    font-size: 12px;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 80px;
+    font-weight: 800;
+    letter-spacing: -4px;
+}
+
+h1 span {
+    font-style: italic;
+    font-weight: 400;
+}
+
+.description {
+    margin-top: 20px;
+    line-height: 1.7;
+    color: #777;
+}
+
+.button {
+    margin-top: 30px;
+
+    padding: 14px 25px;
+
+    background: #222;
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 30px;
+
+    transition: 0.3s;
+}
+
+.button:hover {
+    transform: translateY(-4px);
+}
+
+
+/* ALBUM */
+
+.albums {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+
+    padding: 20px 40px 80px;
+}
+
+.album-card {
+    width: 220px;
+    height: 180px;
+
+    padding: 25px;
+
+    border: 1px solid #ddd;
+    border-radius: 25px;
+
+    background: white;
+
+    transition: 0.4s;
+}
+
+.album-card:hover {
+    transform: translateY(-10px) rotate(-1deg);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+.icon {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.album-card h2 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.album-card p {
+    color: #888;
+    font-size: 13px;
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+
+    color: #999;
+    font-size: 12px;
+}
+/* ALBUM PAGE */
+
+.album-page {
+    max-width: 900px;
+    margin: auto;
+    padding: 80px 30px;
+}
+
+.page-title {
+    margin-bottom: 60px;
+}
+
+.page-title h1 {
+    font-size: 70px;
+    margin-bottom: 15px;
+}
+
+.page-title p:last-child {
+    color: #888;
+}
+
+.album-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.big-album {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    padding: 30px;
+    min-height: 120px;
+
+    background: white;
+
+    border: 1px solid #ddd;
+    border-radius: 25px;
+
+    text-decoration: none;
+    color: #222;
+
+    transition: 0.4s;
+}
+
+.big-album:hover {
+    transform: translateX(10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.album-number {
+    font-size: 14px;
+    color: #999;
+    min-width: 30px;
+}
+
+.big-album h2 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.big-album p {
+    font-size: 13px;
+    color: #888;
+}
+
+.arrow {
+    margin-left: auto;
+    font-size: 28px;
+    transition: 0.3s;
+}
+
+.big-album:hover .arrow {
+    transform: translateX(8px);
+}
+/* UPLOAD FOTO */
+
+.upload-area {
+    margin-bottom: 40px;
+}
+
+.upload-button {
+    display: inline-block;
+    padding: 14px 25px;
+
+    background: #222;
+    color: white;
+
+    border-radius: 30px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.upload-button:hover {
+    transform: translateY(-3px);
+    opacity: 0.85;
+}
+
+#uploadInput {
+    display: none;
+}
+
+
+/* PHOTO GRID */
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.photo-card {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+
+    overflow: hidden;
+    border-radius: 20px;
+
+    background: #eee;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: 0.4s;
+}
+
+.photo-card:hover img {
+    transform: scale(1.05);
+}
+/* GALERI FOTO */
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.photo-card {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #eee;
+}
+
+.photo-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.photo-card:hover img {
+    transform: scale(1.06);
+}
+
+/* TOMBOL HAPUS */
+
+.delete-photo {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    width: 32px;
+    height: 32px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, 0.9);
+    color: #222;
+
+    font-size: 20px;
+    cursor: pointer;
+
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.photo-card:hover .delete-photo {
+    opacity: 1;
+}
+
+.delete-photo:hover {
+    transform: scale(1.1);
+}
+/* JUDUL GALERI */
+
+.gallery-title {
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+/* RESPONSIVE GALERI */
+
+@media (max-width: 768px) {
+    .photo-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+}
+
+@media (max-width: 480px) {
+    .photo-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* MEMORIES */
+
+.memory-box {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 40px;
+    text-align: center;
+
+    background: white;
+    border-radius: 25px;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.memory-box h2 {
+    margin-bottom: 15px;
+}
+
+.memory-box p {
+    line-height: 1.7;
+}
+/* MEMORY FORM */
+
+.memory-form {
+    max-width: 600px;
+    margin: 30px auto;
+}
+
+.memory-form input[type="text"],
+.memory-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 14px 16px;
+    margin-bottom: 15px;
+
+    border: 1px solid #ddd;
+    border-radius: 15px;
+
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+
+    outline: none;
+}
+
+.memory-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+.memory-form input[type="file"] {
+    display: none;
+}
+
+/* MEMORY CARD */
+
+.memory-card {
+    position: relative;
+
+    background: white;
+    border-radius: 20px;
+
+    overflow: hidden;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.memory-card img {
+    width: 100%;
+    height: 250px;
+
+    object-fit: cover;
+    display: block;
+}
+
+.memory-card h3 {
+    margin: 18px 18px 8px;
+}
+
+.memory-card p {
+    margin: 0 18px 20px;
+
+    line-height: 1.6;
+}
+
+.memory-card .delete-photo {
+    opacity: 0;
+}
+
+.memory-card:hover .delete-photo {
+    opacity: 1;
+}

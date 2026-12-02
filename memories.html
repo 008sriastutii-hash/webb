@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Memories - SnapGaleri</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">SNAPGALERI ✦</div>
+
+        <div class="menu">
+            <a href="index.html">Home</a>
+            <a href="album.html">Album</a>
+            <a href="memories.html">Memories</a>
+        </div>
+    </nav>
+
+   <main class="album-page">
+
+    <div class="page-title">
+
+        <p class="small-text">LITTLE MOMENTS</p>
+
+        <h1>Memories</h1>
+
+        <p>Save the moments that mean something to you.</p>
+
+    </div>
+
+    <div class="memory-form">
+
+    <input
+        type="text"
+        id="memoryTitle"
+        placeholder="Judul memory"
+    >
+
+    <textarea
+        id="memoryStory"
+        placeholder="Ceritakan sedikit tentang momen ini..."
+    ></textarea>
+
+    <label for="memoryInput" class="upload-button">
+        + Pilih Foto
+    </label>
+
+    <input
+        type="file"
+        id="memoryInput"
+        accept="image/*"
+    >
+
+</div>
+
+    <h2 class="gallery-title">My Memories ♡</h2>
+
+    <div id="memoryGrid" class="photo-grid"></div>
+
+</main>
+
+</body>
+    <footer>
+        <p>galery-astuti</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
